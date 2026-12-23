@@ -1,0 +1,6 @@
+framework module UBiddingAdMeiShuAdapter {
+  umbrella header "UBiddingAdMeiShuAdapter-umbrella.h"
+
+  export *
+  module * { export * }
+}
